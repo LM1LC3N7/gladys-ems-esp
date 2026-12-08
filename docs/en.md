@@ -234,3 +234,5 @@ The integration calls the API of [EMS-ESP](https://github.com/emsesp/EMS-ESP32)
 (firmware under the GPL-3.0 license) as
 [docs.emsesp.org](https://docs.emsesp.org/) documents it; no code of EMS-ESP
 is reused. See THIRD_PARTY_NOTICES.md.
+
+EMS-ESP and its logo are trademarks of the emsesp.org Team. This integration is unofficial and is not affiliated with, endorsed or sponsored by the emsesp.org Team.

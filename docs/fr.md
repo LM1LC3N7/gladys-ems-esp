@@ -249,3 +249,5 @@ L'intégration appelle l'API d'[EMS-ESP](https://github.com/emsesp/EMS-ESP32)
 (micrologiciel sous licence GPL-3.0) telle que
 [docs.emsesp.org](https://docs.emsesp.org/) la documente ; aucun code
 d'EMS-ESP n'est repris. Voir THIRD_PARTY_NOTICES.md.
+
+EMS-ESP et son logo sont des marques d'emsesp.org Team. Cette intégration est non officielle, sans lien avec emsesp.org Team ni approuvée par emsesp.org Team.

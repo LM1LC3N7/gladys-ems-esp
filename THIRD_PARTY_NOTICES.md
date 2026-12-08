@@ -18,3 +18,5 @@ from scratch, in JavaScript, and nothing of its text was copied.
 
 The names Bosch, Buderus, Junkers, Nefit, Worcester and Sieger are those of
 their owners; this integration is not affiliated with them nor with EMS-ESP.
+
+EMS-ESP and its logo are trademarks of the emsesp.org Team. This integration is unofficial and is not affiliated with, endorsed or sponsored by the emsesp.org Team.

@@ -160,3 +160,4 @@ stopSentAt` in `observe()` (a read begun before a stop left is already
 - The hot water mode of the thermostat (`thermostat/dhw/mode`), one-time
   charge (bounded in time), setpoints in °F with exact conversion.
 - Energy counters (with the guard of gladys-p1-monitor), heat pump details.
+- 2026-12-08 — Logo: permitted; no terms or trademark page on https://emsesp.org (only 'Copyright © 2025 emsesp.org Team' in the footer); logo = https://emsesp.org/media/logo/boiler.svg (alt 'EMS-ESP Logo' on the site, header logo); holder 'emsesp.org Team' read in the footer.
